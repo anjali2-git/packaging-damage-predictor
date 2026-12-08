@@ -1,0 +1,35 @@
+{
+  "best_model": "logistic_regression",
+  "all_models": {
+    "logistic_regression": {
+      "cv_auc": 0.7692,
+      "test_auc": 0.795,
+      "test_pr_auc": 0.3728,
+      "brier": 0.091
+    },
+    "random_forest": {
+      "cv_auc": 0.7543,
+      "test_auc": 0.7538,
+      "test_pr_auc": 0.3002,
+      "brier": 0.0963
+    },
+    "gradient_boosting": {
+      "cv_auc": 0.7436,
+      "test_auc": 0.7609,
+      "test_pr_auc": 0.2916,
+      "brier": 0.0973
+    }
+  },
+  "threshold": 0.13,
+  "confusion": {
+    "tn": 1017,
+    "fp": 388,
+    "fn": 51,
+    "tp": 144
+  },
+  "recall_damaged": 0.738,
+  "precision_damaged": 0.271,
+  "cost_with_model_inr": 156300,
+  "cost_do_nothing_inr": 292500,
+  "saving_pct": 46.6
+}
